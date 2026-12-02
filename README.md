@@ -49,7 +49,7 @@ Four complementary initiatives representing enterprise AI strategy, clinical art
 
 **Enterprise Healthcare AI Investment, Portfolio Strategy & Value Realization**
 
-An integrated executive consulting portfolio demonstrating evidence-led healthcare AI investment assessment, financial appraisal, strategic sourcing, capital allocation, investment governance and benefits realization.
+An integrated executive consulting portfolio demonstrating evidence-led healthcare AI investment assessment, financial appraisal, strategic sourcing, capital allocation, investment governance, and benefits realization.
 
 **Portfolio scope**
 
@@ -146,7 +146,7 @@ Publication details will be provided following the appropriate research, review,
 | Advanced Certification in Data Science & Artificial Intelligence | IIT Roorkee & Intellipaat |
 | Bachelor of Medicine, Bachelor of Surgery — MBBS | Ebonyi State University |
 | AI for Healthcare Nanodegree | DHA |
-| AI Product Management | Edureka — In Progress |
+| AI Product Management | Edureka |
 | AI Governance Practitioner | Professional Certification |
 | Certified Scrum Product Owner — CSPO | Scrum Alliance |
 
@@ -166,9 +166,9 @@ Publication details will be provided following the appropriate research, review,
 
 ## Professional Direction
 
-My long-term professional focus is healthcare AI strategy and transformation leadership, with particular emphasis on enterprise AI governance, clinical intelligence, responsible AI adoption and sustainable healthcare value creation.
+My long-term professional focus is healthcare AI strategy and transformation leadership, with particular emphasis on enterprise AI governance, clinical intelligence, responsible AI adoption, and sustainable healthcare value creation.
 
-I am interested in professional opportunities and collaborations spanning healthcare AI strategy, digital health transformation, clinical AI leadership, enterprise AI governance and healthcare innovation.
+I am interested in professional opportunities and collaborations spanning healthcare AI strategy, digital health transformation, clinical AI leadership, enterprise AI governance, and healthcare innovation.
 
 ---
 
