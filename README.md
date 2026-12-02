@@ -1,5 +1,7 @@
 
-# Dr. Samuel Israel
+# Dr. Samuel Israel, MD, CSPO
+
+**Master of Information Technology (AI Specialization) — In Progress**
 
 ### Healthcare AI Strategist | Enterprise AI Governance & Responsible AI | Digital Health Transformation | Product Discovery
 
