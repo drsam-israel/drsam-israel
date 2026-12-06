@@ -20,9 +20,9 @@
 
 Physician and multidisciplinary healthcare AI professional with over 18 years of clinical and healthcare experience, complemented by capabilities in artificial intelligence, enterprise data strategy, business analysis, AI product management and digital health transformation.
 
-My professional focus is on bridging clinical medicine, enterprise AI strategy, investment decision-making, and responsible technology adoption to enable safe, evidence-led and sustainable healthcare transformation.
+My professional focus is on bridging clinical medicine, enterprise AI strategy, responsible AI governance, investment decision-making and technology adoption to enable safe, evidence-led and sustainable healthcare transformation.
 
-I approach artificial intelligence not merely as a technological capability, but as an enterprise investment requiring strategic alignment, credible evidence, economic discipline, clinical assurance and accountable value realization.
+I approach artificial intelligence not merely as a technological capability, but as an enterprise investment requiring strategic alignment, credible evidence, economic discipline, clinical assurance, responsible governance and accountable value realization.
 
 ---
 
@@ -31,7 +31,8 @@ I approach artificial intelligence not merely as a technological capability, but
 | Strategic Domain | Professional Focus |
 |:---|:---|
 | Healthcare AI Strategy | Enterprise AI roadmaps, opportunity assessment and strategic alignment |
-| Enterprise AI Governance | AI risk management, responsible AI, assurance and lifecycle governance |
+| Enterprise AI Governance | AI governance frameworks, policies, executive accountability and lifecycle oversight |
+| Responsible AI, Risk & Assurance | AI risk assessment, clinical safety, assurance and regulatory alignment |
 | Digital Health Transformation | Enterprise capability assessment, interoperability and transformation strategy |
 | AI Product Discovery & Strategy | Opportunity validation, business cases, prioritization and product value |
 | AI Investment Strategy | Investment appraisal, strategic sourcing, portfolio prioritization and capital allocation |
@@ -45,9 +46,45 @@ I approach artificial intelligence not merely as a technological capability, but
 
 ## Flagship Professional Portfolio
 
-Four complementary initiatives representing enterprise AI strategy, clinical artificial intelligence, applied research and scientific scholarship.
+Five complementary initiatives representing enterprise AI governance, strategic investment, clinical artificial intelligence, applied research and scientific scholarship.
 
-### 01 | HealthCapital AI™
+### 01 | ANIHG — Enterprise AI Governance
+
+**Enterprise Healthcare AI Governance, Responsible AI, Risk Management & Assurance**
+
+An integrated enterprise AI governance policy suite and operational governance framework designed for healthcare organizations seeking to establish safe, accountable, risk-based and responsible AI adoption across the enterprise.
+
+Developed around the Advanced National Integrated Healthcare Group (ANIHG), a conceptual reference healthcare enterprise, the initiative demonstrates the translation of international AI governance principles into organizational policies, accountability structures, risk management processes and practical governance instruments.
+
+**Enterprise governance scope**
+
+- Enterprise AI governance charter.
+- Enterprise AI governance policy.
+- AI risk management policy.
+- AI user policy.
+- Integrated AI policy.
+- AI system inventory and lifecycle oversight.
+- AI risk assessment and risk registers.
+- Executive accountability and governance responsibilities.
+- Clinical AI safety and responsible AI assurance.
+- International standards and regulatory alignment.
+
+**Governance foundations**
+
+- ISO/IEC 42001:2023 — Artificial Intelligence Management Systems.
+- ISO/IEC 23894:2023 — Artificial Intelligence Risk Management.
+- ISO 31000:2018 — Risk Management Guidelines.
+- NIST AI Risk Management Framework.
+
+**Strategic intent:** Establish an enterprise-wide governance foundation that enables healthcare organizations to adopt artificial intelligence responsibly, manage AI-related risks, strengthen accountability and support sustainable healthcare transformation.
+
+**Status:** Published enterprise AI governance portfolio initiative, with supporting governance artifacts subject to continued development.
+
+[![View ANIHG Enterprise AI Governance](https://img.shields.io/badge/View-ANIHG_Enterprise_AI_Governance-087F8C?style=for-the-badge)](https://github.com/drsam-israel/ANIHG-Enterprise-AI-Governance)
+
+---
+
+### 02 | HealthCapital AI™
 
 **Enterprise Healthcare AI Investment, Portfolio Strategy & Value Realization**
 
@@ -68,7 +105,7 @@ An integrated executive consulting portfolio demonstrating evidence-led healthca
 
 ---
 
-### 02 | SepsisIQ-V2
+### 03 | SepsisIQ-V2
 
 **Clinical AI & Sepsis Early Warning Intelligence**
 
@@ -85,13 +122,13 @@ A clinical artificial intelligence portfolio focused on early sepsis recognition
 
 The project integrates clinical expertise and artificial intelligence while recognizing the importance of comparator performance, external validation and clinical governance.
 
-**Status:** Existing clinical AI portfolio demonstrator.
+**Status:** Published clinical AI portfolio demonstrator.
 
 [![View SepsisIQ-V2](https://img.shields.io/badge/View-SepsisIQ--V2-087F8C?style=for-the-badge)](https://github.com/drsam-israel/SepsisIQ-V2)
 
 ---
 
-### 03 | Master's Research Project
+### 04 | Master's Research Project
 
 **Healthcare AI Translation & Decision Support**
 
@@ -112,7 +149,7 @@ Research materials will be shared subject to appropriate academic and publicatio
 
 ---
 
-### 04 | Healthcare AI Research Publication
+### 05 | Healthcare AI Research Publication
 
 **Scientific Research & Evidence Generation**
 
@@ -126,9 +163,23 @@ Publication details will be provided following the appropriate research, review,
 
 ---
 
+## Integrated Strategic Portfolio
+
+| Flagship Initiative | Strategic Capability | Status |
+|:---|:---|:---|
+| ANIHG — Enterprise AI Governance | Enterprise AI governance, responsible AI, risk management and assurance | Published |
+| HealthCapital AI™ | AI investment strategy, capital allocation and value realization | Published |
+| SepsisIQ-V2 | Clinical AI, predictive intelligence and clinical safety | Published |
+| Master's Research Project | Healthcare AI translation, scientific validation and technology assessment | In Progress |
+| Healthcare AI Research Publication | Scientific research and evidence generation | Planned |
+
+Together, these initiatives demonstrate a multidisciplinary approach to healthcare AI transformation, integrating governance, investment discipline, clinical intelligence, scientific evaluation and sustainable enterprise value.
+
+---
+
 ## Enterprise AI Transformation Philosophy
 
-> Healthcare AI transformation must be clinically relevant, strategically aligned, economically defensible, responsibly governed, and accountable for measurable enterprise value.
+> Healthcare AI transformation must be clinically relevant, strategically aligned, economically defensible, responsibly governed, scientifically evaluated, and accountable for measurable enterprise value.
 
 | Guiding Principle | Strategic Intent |
 |:---|:---|
@@ -136,6 +187,7 @@ Publication details will be provided following the appropriate research, review,
 | Strategic Alignment | Connect AI capabilities to organizational priorities |
 | Economic Discipline | Establish credible investment and value propositions |
 | Responsible Governance | Embed safety, accountability and risk management |
+| Scientific Rigor | Establish credible evidence through appropriate evaluation and validation |
 | Evidence & Value Realization | Validate performance and measure attributable outcomes |
 
 ---
@@ -157,8 +209,9 @@ Publication details will be provided following the appropriate research, review,
 ## Research & Professional Interests
 
 - Enterprise healthcare AI strategy and investment governance.
+- Enterprise AI governance frameworks and management systems.
 - Responsible generative and agentic AI in healthcare.
-- Clinical AI assurance and risk management.
+- Clinical AI assurance, safety and risk management.
 - Healthcare technology assessment and AI translation.
 - Digital health transformation and clinical informatics.
 - Enterprise AI value realization.
@@ -168,15 +221,17 @@ Publication details will be provided following the appropriate research, review,
 
 ## Professional Direction
 
-My long-term professional focus is healthcare AI strategy and transformation leadership, with particular emphasis on enterprise AI governance, clinical intelligence, responsible AI adoption, and sustainable healthcare value creation.
+My long-term professional focus is healthcare AI strategy and transformation leadership, with particular emphasis on enterprise AI governance, clinical intelligence, responsible AI adoption, investment strategy, and sustainable healthcare value creation.
 
-I am interested in professional opportunities and collaborations spanning healthcare AI strategy, digital health transformation, clinical AI leadership, enterprise AI governance, and healthcare innovation.
+I am interested in professional opportunities and collaborations spanning healthcare AI strategy, digital health transformation, clinical AI leadership, enterprise AI governance, responsible AI assurance, and healthcare innovation.
 
 ---
 
 ## Portfolio Integrity & Research Ethics
 
 The projects presented in this portfolio represent independent professional initiatives, applied research, and enterprise consulting demonstrators.
+
+Governance frameworks and policy suites demonstrate the application of responsible AI principles within conceptual enterprise environments. They do not constitute organizational certification or evidence of regulatory compliance.
 
 Illustrative financial projections, simulated enterprise environments, and analytical results are distinguished from actual organizational outcomes.
 
@@ -190,10 +245,11 @@ Ongoing academic research and forthcoming publications remain subject to appropr
 
 **Based in Riyadh, Saudi Arabia**
 
-Open to professional collaboration, healthcare AI strategy opportunities, enterprise transformation initiatives, and applied research partnerships.
+Open to professional collaboration, healthcare AI strategy opportunities, enterprise AI governance, enterprise transformation initiatives, and applied research partnerships.
 
 ---
 
 **Clinical Expertise. Strategic Intelligence. Responsible AI. Sustainable Healthcare Value.**
 
 © 2026 Dr. Samuel Israel
+
