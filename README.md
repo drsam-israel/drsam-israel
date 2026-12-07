@@ -19,7 +19,7 @@
 
 ## Executive Professional Profile
 
-Physician and multidisciplinary healthcare AI professional with over 18+ years of clinical and healthcare experience, complemented by capabilities in artificial intelligence, enterprise AI governance, healthcare data strategy, business analysis, AI product management, and digital health transformation.
+Physician and multidisciplinary healthcare AI professional with 18+ years of clinical and healthcare experience, complemented by expertise in artificial intelligence, enterprise AI governance, healthcare data strategy, business analysis, AI product management, and digital health transformation.
 
 My career focus is on bridging clinical medicine, enterprise AI strategy, responsible governance, scientific evaluation, and investment decision-making to enable safe, evidence-led, and sustainable healthcare transformation.
 
@@ -115,7 +115,7 @@ An integrated executive consulting portfolio demonstrating evidence-led healthca
 
 **Executive recommendation:** HOLD discretionary investment under the current illustrative assumptions, preserve capital and undertake structured evidence development.
 
-**Strategic value:** Supporting economically defensible, risk-informed and evidence-led healthcare technology investment decisions.
+**Strategic value:** Supporting economically defensible, risk-informed, and evidence-led healthcare technology investment decisions.
 
 [![View HealthCapital AI](https://img.shields.io/badge/VIEW-HEALTHCAPITAL_AI-C5A059?style=for-the-badge&logo=github&logoColor=white)](https://github.com/drsam-israel/HealthCapital-AI)
 
@@ -140,7 +140,7 @@ The project recognizes the importance of comparator performance, external valida
 
 **Strategic value:** Bridging clinical expertise, predictive intelligence, and responsible evaluation of healthcare AI opportunities.
 
-**Status:** Published clinical AI, portfolio demonstrator.
+**Status:** Published clinical AI and portfolio demonstrator.
 
 [![View SepsisIQ V2](https://img.shields.io/badge/VIEW-SEPSISIQ_V2-102A43?style=for-the-badge&logo=github&logoColor=white)](https://github.com/drsam-israel/SepsisIQ-V2)
 
@@ -152,7 +152,7 @@ The project recognizes the importance of comparator performance, external valida
 
 **Research Title:** Design and Implementation of an AI-Enabled Healthcare Technology Assessment and Clinical Decision Support Platform.
 
-An applied postgraduate research initiative integrating healthcare technology assessment, clinical decision support, predictive intelligence, explainability and responsible AI governance.
+An applied postgraduate research initiative integrating healthcare technology assessment, clinical decision support, predictive intelligence, explainability, and responsible AI governance.
 
 The research uses 30-day hospital readmission prediction among patients with diabetes as an applied clinical AI use case.
 
@@ -184,19 +184,19 @@ The initiative reflects a commitment to methodological rigor, transparent evalua
 
 **Status:** Forthcoming research manuscript — not yet published.
 
-Publication details will be provided following the appropriate academic, research, review, and publication processes.
+Publication details will follow the appropriate academic, research, review, and publication processes.
 
 ---
 
 ## Supporting Enterprise Technology Portfolio
 
-Complementary enterprise technology initiatives demonstrating healthcare architecture, clinical informatics, interoperability, data governance, and organizational transformation capability.
+Complementary enterprise technology initiatives demonstrating healthcare architecture, clinical informatics, interoperability, data governance, and organizational transformation.
 
 ### MetroHealth TransformX™
 
 **Enterprise Healthcare Interoperability, Intelligence & AI Transformation Platform**
 
-An enterprise healthcare technology demonstrator integrating the clinical, operational, financial, and executive intelligence within a simulated healthcare ecosystem.
+An enterprise healthcare technology demonstrator integrating clinical, operational, financial, and executive intelligence within a simulated healthcare ecosystem.
 
 **Core capabilities**
 
@@ -208,7 +208,7 @@ An enterprise healthcare technology demonstrator integrating the clinical, opera
 - Executive AI Copilot.
 - Three-year enterprise digital transformation roadmap.
 
-**Demonstrator scope:** 12 healthcare facilities, 500 patients, 2,000 clinical encounters, 6,000 observations and 2,500 medication records.
+**Demonstrator scope:** 12 healthcare facilities, 500 patients, 2,000 clinical encounters, 6,000 observations, and 2,500 medication records.
 
 **Strategic value:** Demonstrating how integrated healthcare information, enterprise architecture, and intelligent technologies can support organizational transformation and executive decision-making.
 
@@ -240,7 +240,7 @@ An enterprise healthcare informatics and data governance demonstrator integratin
 
 ## Scientific Research & Clinical AI Assurance
 
-My research and professional development focus on strengthening the scientific, clinical, and governance foundations required for responsible healthcare AI adoption.
+My research and professional development focus on strengthening the scientific, clinical, and governance foundations for responsible healthcare AI adoption.
 
 I am particularly interested in the intersection of clinical artificial intelligence, healthcare technology assessment, scientific validation, enterprise governance, and evidence-based technology investment.
 
@@ -249,7 +249,7 @@ I am particularly interested in the intersection of clinical artificial intellig
 |Research & Assurance Domain |Evaluation Focus |
 |---|---|
 | Discrimination & Calibration | Predictive performance and reliability of estimated probabilities |
-| Clinical Validity & Utility | Clinical relevance, decision value and potential patient-care implications |
+| Clinical Validity & Utility | Clinical relevance, decision value, and potential patient-care implications |
 | Bias & Fairness | Subgroup performance and potential inequities |
 | Robustness & Generalizability | Reliability across populations, settings, and changing conditions |
 | External & Temporal Validation | Performance beyond original development data and time periods |
@@ -282,7 +282,7 @@ These domains represent an ongoing scientific research and competency-developmen
 | Master of Information Technology — Artificial Intelligence Specialization | Miva Open University — In Progress |
 | Artificial Intelligence Governance Professional (AIGP) — Exam Preparation | AI Career Pro Academy — In Progress |
 | Advanced Certification in Data Science & Artificial Intelligence | IIT Roorkee & Intellipaat |
-| Bachelor of Medicine, Bachelor of Surgery — MBBS | Ebonyi State University |
+| Bachelor of Medicine, Bachelor of Surgery — MBBS | Ebonyi State University, 2007 |
 | AI for Healthcare  | Digital Health Africa |
 | AI Product Management | Edureka — In Progress |
 | AI Governance Practitioner | Professional Certification |
